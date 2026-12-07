@@ -1,6 +1,7 @@
 {
   "version":1,"dataset":"sample","results":
 [
+{"date":"2026-12-07","number":20},
 {"date":"2026-12-06","number":24},
 {"date":"2026-12-05","number":52},
 {"date":"2026-12-04","number":23},
